@@ -1,0 +1,6 @@
+{
+  "name": "Education Hub Bilaspur",
+  "description": "Complete production-ready AI educational advertising and management platform with AI ad generation, interactive canvas poster builder, campaigns, and lead pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
